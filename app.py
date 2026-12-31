@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw, ImageOps
 # PAGE CONFIGURATION
 # ------------------------------------------------------------
 st.set_page_config(
-    page_title="Group 1 Linear Algebra",
+    page_title="Group 2 Linear Algebra",
     page_icon="📐",
     layout="wide",
 )
@@ -771,11 +771,11 @@ def footer():
             border-radius: 10px 10px 0 0;
         ">
             <div style="font-family: Georgia, serif; font-size: 1.7rem; font-weight: bold;">
-                Group 1 · Linear Algebra
+                Group 2 · Linear Algebra
             </div>
             <p>Vectors, matrices, and geometric transformations — made interactive.</p>
             <hr style="border-color: rgba(245,232,170,.4);">
-            <small>© 2026 Group 1 Linear Algebra. All rights reserved.</small>
+            <small>© 2026 Group 2 Linear Algebra. All rights reserved.</small>
         </div>
         """,
         unsafe_allow_html=True,
